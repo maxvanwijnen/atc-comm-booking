@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aero Locarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250418T092053Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aero Locarno Candidate: Jacopo Fabio Frigerio - 1987-12-20 - 2025 04 28 10:00 - IFR RT
+
+DTSTART:20250428T080000Z
+
+DTEND:20250428T083000Z
+
+SUMMARY:Aero Locarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

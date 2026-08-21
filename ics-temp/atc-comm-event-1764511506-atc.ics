@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251130T150506Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy Candidate: Armemi Hitaj - 2006-05-24 - 2025 12 03 08:30 - VFR RT
+
+DTSTART:20251203T073000Z
+
+DTEND:20251203T080000Z
+
+SUMMARY:Flying Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

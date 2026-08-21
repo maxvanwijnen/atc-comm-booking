@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilù //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220216T183923Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilù  Candidate: Linda Casanova - 2003-01-08 - 2022 02 28 09:00 - VFR RT
+
+DTSTART:20220228T080000Z
+
+DTEND:20220228T083000Z
+
+SUMMARY:Avilù  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

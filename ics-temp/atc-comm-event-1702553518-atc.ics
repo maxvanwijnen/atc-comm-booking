@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aero Locarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20231214T123158Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aero Locarno Candidate: Daniëlle Martens - 2004-09-22 - 2023 12 18 09:00 - VFR RT
+
+DTSTART:20231218T080000Z
+
+DTEND:20231218T083000Z
+
+SUMMARY:Aero Locarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

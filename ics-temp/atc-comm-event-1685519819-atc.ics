@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Executive Flight//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230531T095659Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Executive Flight Candidate: Andres Heisterkamp - 2003-11-24 - 2023 06 12 15:30 - VFR RT
+
+DTSTART:20230612T133000Z
+
+DTEND:20230612T140000Z
+
+SUMMARY:Executive Flight - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

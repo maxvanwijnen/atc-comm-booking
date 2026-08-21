@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250818T142941Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy Candidate: Giancarlo Cipparrone - 1999-09-16 - 2025 08 22 09:00 - VFR RT
+
+DTSTART:20250822T070000Z
+
+DTEND:20250822T073000Z
+
+SUMMARY:Flying Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

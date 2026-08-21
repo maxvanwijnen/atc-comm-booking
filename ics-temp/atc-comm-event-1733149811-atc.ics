@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aero Locarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241202T153011Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aero Locarno Candidate: Peter Skert - 1996-04-04 - 2024 12 07 11:00 - IFR RT
+
+DTSTART:20241207T100000Z
+
+DTEND:20241207T103000Z
+
+SUMMARY:Aero Locarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

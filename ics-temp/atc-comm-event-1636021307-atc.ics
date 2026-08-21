@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211104T112147Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy \nFilipp Khramushin : 08-07-1997
+
+DTSTART:20211109T143000Z
+
+DTEND:20211109T150000Z
+
+SUMMARY:Flying Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

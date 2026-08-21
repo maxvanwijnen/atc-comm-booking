@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Executive Flight//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210430T091117Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Executive Flight \nEdgar Wagerner : 02-03-1976
+
+DTSTART:20210503T070000Z
+
+DTEND:20210503T073000Z
+
+SUMMARY:Executive Flight - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

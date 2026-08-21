@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Prepair.cloud//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250401T223237Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Prepair.cloud Candidate: test - 1989-09-06 - 2025 04 23 11:30 - VFR RT
+
+DTSTART:20250423T093000Z
+
+DTEND:20250423T100000Z
+
+SUMMARY:Prepair.cloud - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

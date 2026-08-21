@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alipio Correia Reis//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211028T214318Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alipio Correia Reis \nAlipio Correia Reis : 24-02-1993
+
+DTSTART:20211029T133000Z
+
+DTEND:20211029T140000Z
+
+SUMMARY:Alipio Correia Reis - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

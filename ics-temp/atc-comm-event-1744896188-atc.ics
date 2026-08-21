@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Kateřina Šmolíková//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250417T152308Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Kateřina Šmolíková Candidate: Kateřina Šmolíková  - 1993-04-02 - 2025 04 19 09:30 - VFR RT
+
+DTSTART:20250419T073000Z
+
+DTEND:20250419T080000Z
+
+SUMMARY:Kateřina Šmolíková - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

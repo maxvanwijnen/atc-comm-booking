@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//NoCompany//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240516T152036Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: NoCompany Candidate: Florian Marcus Binder - 1984-10-14 - 2024 05 25 09:00 - IFR RT
+
+DTSTART:20240525T070000Z
+
+DTEND:20240525T073000Z
+
+SUMMARY:NoCompany - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aero Locarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241202T154914Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aero Locarno Candidate: Christian Andreani - 2004-08-07 - 2024 12 06 10:30 - IFR RT
+
+DTSTART:20241206T093000Z
+
+DTEND:20241206T100000Z
+
+SUMMARY:Aero Locarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

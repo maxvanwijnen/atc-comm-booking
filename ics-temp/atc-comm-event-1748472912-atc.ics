@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Surya Sanchez//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250529T005512Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Surya Sanchez Candidate: Surya Sanchez - 1994-12-01 - 2025 06 06 10:00 - VFR RT
+
+DTSTART:20250606T080000Z
+
+DTEND:20250606T083000Z
+
+SUMMARY:Surya Sanchez - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

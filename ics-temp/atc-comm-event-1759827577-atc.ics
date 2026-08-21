@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aero Locarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251007T105937Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aero Locarno Candidate: Goede Theodorus Adrianus Petrus Vermeltfoort - 2005-02-24 - 2025 10 20 10:00 - VFR RT
+
+DTSTART:20251020T080000Z
+
+DTEND:20251020T083000Z
+
+SUMMARY:Aero Locarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

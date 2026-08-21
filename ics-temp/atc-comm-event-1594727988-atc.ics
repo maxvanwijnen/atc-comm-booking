@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200714T115948Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy 
+
+ 
+ \nAleksandra Dziduch : 30-05-1995
+
+DTSTART:20200716T070000Z
+
+DTEND:20200716T073000Z
+
+SUMMARY:Flying Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Punitzflug//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210505T175155Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Punitzflug \nRobin Hasso : 08-08-1988
+
+DTSTART:20210511T143000Z
+
+DTEND:20210511T150000Z
+
+SUMMARY:Punitzflug - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

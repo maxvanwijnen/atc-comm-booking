@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20221111T152557Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy Candidate: Mohamad Hafs Ashour - 2003-05-30 - 2022 11 14 09:00 - VFR RT
+
+DTSTART:20221114T080000Z
+
+DTEND:20221114T083000Z
+
+SUMMARY:Flying Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

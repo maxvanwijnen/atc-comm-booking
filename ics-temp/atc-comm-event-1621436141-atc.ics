@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Executive Flight//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210519T145541Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Executive Flight \nGijsbert Meuleman : 10-08-1989
+
+DTSTART:20210526T153000Z
+
+DTEND:20210526T160000Z
+
+SUMMARY:Executive Flight - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

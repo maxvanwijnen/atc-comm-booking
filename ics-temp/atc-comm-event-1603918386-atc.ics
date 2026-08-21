@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Prepair.cloud//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20201028T205306Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Prepair.cloud 
+
+ 
+ \nadasdasd : 02-02-2014
+
+DTSTART:20201022T063000Z
+
+DTEND:20201022T070000Z
+
+SUMMARY:Prepair.cloud - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

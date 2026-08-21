@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Georg Kling//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200715T135904Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Georg Kling 
+
+ 
+ 
+
+DTSTART:19691231T220000Z
+
+DTEND:19691231T220000Z
+
+SUMMARY:Georg Kling - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

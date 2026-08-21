@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Austrian Aviation Training GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260811T085008Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Austrian Aviation Training GmbH Candidate: Balpreet Bopa Rai Kaur - 2007-06-11 - 2026 08 16 14:30 - IFR RT
+
+DTSTART:20260816T123000Z
+
+DTEND:20260816T130000Z
+
+SUMMARY:Austrian Aviation Training GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

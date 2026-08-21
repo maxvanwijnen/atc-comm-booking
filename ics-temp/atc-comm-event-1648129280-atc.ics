@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alsa Aero Locarno SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220324T144120Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alsa Aero Locarno SA Candidate: Giulio Caccialanza - 1997-12-10 - 2022 04 06 10:00 - VFR RT
+
+DTSTART:20220406T080000Z
+
+DTEND:20220406T083000Z
+
+SUMMARY:Alsa Aero Locarno SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

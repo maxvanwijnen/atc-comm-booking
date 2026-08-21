@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200728T100248Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy 
+
+ 
+ \nMoosa Lujain Ashraf : 29-11-1999\nAbdulla Azzam Yoosuf : 05-12-2000
+
+DTSTART:20200805T063000Z
+
+DTEND:20200805T073000Z
+
+SUMMARY:Flying Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

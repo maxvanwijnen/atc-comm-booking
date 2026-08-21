@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220603T161121Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy s.r.o. Candidate: Mark  Roynberg - 2000-06-07 - 2022 06 09 15:30 - VFR RT
+
+DTSTART:20220609T133000Z
+
+DTEND:20220609T140000Z
+
+SUMMARY:Flying Academy s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

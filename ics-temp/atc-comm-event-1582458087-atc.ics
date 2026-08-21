@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//DSA a.s.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200223T114127Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: DSA a.s. 
+
+ 
+ \nJaroslav Kašpar : 28-09-1974
+
+DTSTART:20200309T153000Z
+
+DTEND:20200309T160000Z
+
+SUMMARY:DSA a.s. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

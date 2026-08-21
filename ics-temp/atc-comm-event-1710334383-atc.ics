@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//AeroLocarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240313T135303Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: AeroLocarno Candidate: Bogdan Catinean - 1985-04-12 - 2024 03 20 08:30 - IFR RT
+
+DTSTART:20240320T073000Z
+
+DTEND:20240320T080000Z
+
+SUMMARY:AeroLocarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

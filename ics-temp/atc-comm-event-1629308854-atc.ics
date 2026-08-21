@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//European Flight Training//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210818T174734Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: European Flight Training \nFatih Alanat : 09-06-1987
+
+DTSTART:20210823T070000Z
+
+DTEND:20210823T073000Z
+
+SUMMARY:European Flight Training - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

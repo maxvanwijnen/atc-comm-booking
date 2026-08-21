@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu - Lugano//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230410T212645Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu - Lugano Candidate: Cipriano Piccoli - 1976-02-23 - 2023 04 17 12:30 - VFR RT
+
+DTSTART:20230417T103000Z
+
+DTEND:20230417T110000Z
+
+SUMMARY:Avilu - Lugano - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

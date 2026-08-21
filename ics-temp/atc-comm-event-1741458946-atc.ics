@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly Czech s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250308T193546Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly Czech s.r.o. Candidate: Marek Korpa - -- - 2025 03 19 10:30 - VFR RT
+
+DTSTART:20250319T093000Z
+
+DTEND:20250319T100000Z
+
+SUMMARY:Fly Czech s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

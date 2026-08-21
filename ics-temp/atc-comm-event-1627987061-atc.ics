@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alsa Aero Locarno SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210803T103741Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alsa Aero Locarno SA \nDavid Thomas Gerardus Wintgens : 05-06-1991\nDavid Thomas Gerardus Wintgens : 05-06-1991
+
+DTSTART:20210804T080000Z
+
+DTEND:20210804T083000Z
+
+SUMMARY:Alsa Aero Locarno SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,30 @@
+body {
+	margin:0px;
+	padding:0px;
+	font-family: "Roboto";
+	color:#676767;
+}
+html {
+	padding: 0px;
+	margin: 0px;	
+}
+ul {
+	padding: 0px;
+}
+div {
+	box-sizing: border-box;
+}
+h1, h2, h3, h4, h5, h6 {
+	font-family: "Rubik";
+	color:#676767;
+}
+h2 {
+	margin-bottom:0px;
+}
+input {
+	padding: 8px;
+	display: block;
+}
+
+
+

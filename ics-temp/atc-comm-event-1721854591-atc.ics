@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly Czech s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240724T225631Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly Czech s.r.o. Candidate: Jonah Surotchak - 2007-01-20 - 2024 07 25 13:30 - VFR RT
+
+DTSTART:20240725T113000Z
+
+DTEND:20240725T120000Z
+
+SUMMARY:Fly Czech s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

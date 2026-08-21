@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Simplon Air GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250130T203141Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Simplon Air GmbH Candidate: Raffaele Patelli - 2006-06-17 - 2025 02 10 09:00 - VFR RT
+
+DTSTART:20250210T080000Z
+
+DTEND:20250210T083000Z
+
+SUMMARY:Simplon Air GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

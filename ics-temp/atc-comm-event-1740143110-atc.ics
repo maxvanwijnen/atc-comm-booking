@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250221T140510Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR, s.r.o. Candidate: Maria Liya Antony - 2007-02-25 - 2025 03 11 12:30 - VFR RT
+
+DTSTART:20250311T113000Z
+
+DTEND:20250311T120000Z
+
+SUMMARY:F AIR, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

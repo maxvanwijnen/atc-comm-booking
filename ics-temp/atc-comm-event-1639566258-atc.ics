@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Emanuele Vellati//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211215T120418Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Emanuele Vellati \nEmanuele Vellati : 08-10-1984
+
+DTSTART:20211220T083000Z
+
+DTEND:20211220T090000Z
+
+SUMMARY:Emanuele Vellati - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

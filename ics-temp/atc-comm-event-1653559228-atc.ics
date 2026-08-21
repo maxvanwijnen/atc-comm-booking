@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Executive Flight//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220526T120028Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Executive Flight Candidate: Nikita Anatoljevitsj Andreev - 1965-05-20 - 2022 05 26 14:30 - VFR RT
+
+DTSTART:20220526T123000Z
+
+DTEND:20220526T130000Z
+
+SUMMARY:Executive Flight - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

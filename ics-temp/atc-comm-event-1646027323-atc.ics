@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Arjan Ligthart//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220228T064843Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Arjan Ligthart Candidate: Arjan Ligthart - 1971-07-12 - 2022 02 28 11:30 - VFR RT
+
+DTSTART:20220228T103000Z
+
+DTEND:20220228T110000Z
+
+SUMMARY:Arjan Ligthart - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

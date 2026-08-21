@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly EPT Spain//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260504T142837Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly EPT Spain Candidate: Gianluca Cremona - 2006-11-26 - 2026 05 07 10:30 - VFR RT
+
+DTSTART:20260507T083000Z
+
+DTEND:20260507T090000Z
+
+SUMMARY:Fly EPT Spain - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

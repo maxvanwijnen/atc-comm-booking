@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR Branch Karlovy Vary//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200211T081658Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR Branch Karlovy Vary 
+
+ 
+ \nXie Keyi : 18-03-1992\nDing Xiaofan : 18-11-1996\nJia Siyang : 01-01-1995\nLi Fengyuan : 20-11-1995
+
+DTSTART:20200225T080000Z
+
+DTEND:20200225T100000Z
+
+SUMMARY:F AIR Branch Karlovy Vary - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

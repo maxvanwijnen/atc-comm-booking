@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//JetForTrip s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241018T160913Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: JetForTrip s.r.o. Candidate: Marek Špidlen - 1997-11-19 - 2024 10 24 11:30 - VFR RT
+
+DTSTART:20241024T093000Z
+
+DTEND:20241024T100000Z
+
+SUMMARY:JetForTrip s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

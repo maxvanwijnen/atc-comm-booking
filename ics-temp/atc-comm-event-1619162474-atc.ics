@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flugsportzentrum Tirol//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210423T072114Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flugsportzentrum Tirol \nLukas Demetz : 11-10-1984
+
+DTSTART:20210429T130000Z
+
+DTEND:20210429T133000Z
+
+SUMMARY:Flugsportzentrum Tirol - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

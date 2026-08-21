@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alpha Aviation s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200103T162651Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alpha Aviation s.r.o. 
+
+ 
+ \nDamir Špoljarič : 21-05-1988
+
+DTSTART:20200117T103000Z
+
+DTEND:20200117T110000Z
+
+SUMMARY:Alpha Aviation s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

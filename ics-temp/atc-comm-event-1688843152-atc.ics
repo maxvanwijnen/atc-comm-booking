@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//JetForTrip s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230708T210552Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: JetForTrip s.r.o. Candidate: Peleg Wasserman - 1984-02-08 - 2023 07 13 09:30 - VFR RT
+
+DTSTART:20230713T073000Z
+
+DTEND:20230713T080000Z
+
+SUMMARY:JetForTrip s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

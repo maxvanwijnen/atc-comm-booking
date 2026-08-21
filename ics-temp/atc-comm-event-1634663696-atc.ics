@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly Czech s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211019T191456Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly Czech s.r.o. \nTomas Skrisovsky : 23-02-1979
+
+DTSTART:20211025T120000Z
+
+DTEND:20211025T123000Z
+
+SUMMARY:Fly Czech s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

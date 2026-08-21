@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly Czech s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251119T162721Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly Czech s.r.o. Candidate: Michal Vydrzel - 1978-01-20 - 2025 11 20 11:00 - VFR RT
+
+DTSTART:20251120T100000Z
+
+DTEND:20251120T103000Z
+
+SUMMARY:Fly Czech s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

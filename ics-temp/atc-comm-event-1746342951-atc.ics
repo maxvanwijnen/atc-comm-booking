@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Austrian Aviation Training GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250504T091551Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Austrian Aviation Training GmbH Candidate: Luis Micciollo - 1995-12-13 - 2025 05 05 09:00 - IFR RT
+
+DTSTART:20250505T070000Z
+
+DTEND:20250505T073000Z
+
+SUMMARY:Austrian Aviation Training GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

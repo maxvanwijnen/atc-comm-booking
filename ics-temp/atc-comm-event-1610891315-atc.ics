@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alsa Aero Locarno SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210117T134835Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alsa Aero Locarno SA \nRiccardo Peccati : 31-05-1999\nRiccardo Peccati : 31-05-1999\nAndrea Brusco : 22-07-1999\nAndrea Brusco : 22-07-1999\nOrazio Melone : 31-08-1996\nOrazio Melone : 31-08-1996
+
+DTSTART:20210121T073000Z
+
+DTEND:20210121T103000Z
+
+SUMMARY:Alsa Aero Locarno SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

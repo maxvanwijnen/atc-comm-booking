@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Ing. Radim Laga//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210621T214009Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Ing. Radim Laga \nIng. Radim Laga : 19-10-1990
+
+DTSTART:20210623T083000Z
+
+DTEND:20210623T090000Z
+
+SUMMARY:Ing. Radim Laga - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly Czech s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250106T231121Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly Czech s.r.o. Candidate: Dominik Ivansky - 1997-08-10 - 2025 01 13 13:30 - VFR RT
+
+DTSTART:20250113T123000Z
+
+DTEND:20250113T130000Z
+
+SUMMARY:Fly Czech s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

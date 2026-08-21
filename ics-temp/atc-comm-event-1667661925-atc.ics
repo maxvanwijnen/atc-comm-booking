@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alsa Aero Locarno SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20221105T162525Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alsa Aero Locarno SA Candidate: Gianmarco Salemi - 2000-06-04 - 2022 11 11 09:30 - VFR RT
+
+DTSTART:20221111T083000Z
+
+DTEND:20221111T090000Z
+
+SUMMARY:Alsa Aero Locarno SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

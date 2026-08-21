@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Mâx važ Wijńën//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260719T001201Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Mâx važ Wijńën Candidate: Mâx važ Wijńën - 1989-06-09 - 2026 07 22 13:00 - VFR RT
+
+DTSTART:20260722T110000Z
+
+DTEND:20260722T113000Z
+
+SUMMARY:Mâx važ Wijńën - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

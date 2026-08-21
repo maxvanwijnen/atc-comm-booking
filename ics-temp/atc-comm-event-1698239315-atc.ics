@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Executive Flight//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20231025T150835Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Executive Flight Candidate: Qing Zhan - 1994-11-27 - 2023 11 10 11:30 - VFR RT
+
+DTSTART:20231110T103000Z
+
+DTEND:20231110T110000Z
+
+SUMMARY:Executive Flight - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

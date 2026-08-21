@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//JetForTrip s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251126T083814Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: JetForTrip s.r.o. Candidate: Kristína Parcová - 1998-11-20 - 2025 12 06 10:00 - VFR RT
+
+DTSTART:20251206T090000Z
+
+DTEND:20251206T093000Z
+
+SUMMARY:JetForTrip s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

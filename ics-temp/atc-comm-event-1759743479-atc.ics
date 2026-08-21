@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//No company//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251006T113759Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: No company Candidate: Felipe Cabanas - 1991-12-01 - 2025 10 11 10:00 - VFR RT
+
+DTSTART:20251011T080000Z
+
+DTEND:20251011T083000Z
+
+SUMMARY:No company - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

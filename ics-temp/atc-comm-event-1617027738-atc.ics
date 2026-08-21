@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alsa Aero Locarno SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210329T142218Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alsa Aero Locarno SA \nMatteo Pellegrin Deflorian : 17-02-1997\nMatteo Pellegrin Deflorian : 17-02-1997
+
+DTSTART:20210330T090000Z
+
+DTEND:20210330T100000Z
+
+SUMMARY:Alsa Aero Locarno SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

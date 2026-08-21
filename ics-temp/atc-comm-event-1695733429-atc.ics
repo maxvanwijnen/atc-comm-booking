@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Roman Reznyk//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230926T150349Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Roman Reznyk Candidate: Roman Reznyk - -- - 2023 10 04 09:00 - VFR RT
+
+DTSTART:20231004T070000Z
+
+DTEND:20231004T073000Z
+
+SUMMARY:Roman Reznyk - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

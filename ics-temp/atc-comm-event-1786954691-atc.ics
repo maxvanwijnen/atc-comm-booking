@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260817T101811Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR, s.r.o. Candidate: Itay Singer - 2001-04-30 - 2026 08 21 08:00 - VFR RT
+
+DTSTART:20260821T060000Z
+
+DTEND:20260821T063000Z
+
+SUMMARY:F AIR, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

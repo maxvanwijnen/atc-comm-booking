@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251103T072417Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR, s.r.o. Candidate: Eriks Belgesovs - 2007-08-14 - 2025 11 15 08:30 - VFR RT
+
+DTSTART:20251115T073000Z
+
+DTEND:20251115T080000Z
+
+SUMMARY:F AIR, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Austrian Aviation Training GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260724T123145Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Austrian Aviation Training GmbH Candidate: Ryan TEO - 2007-05-07 - 2026 07 27 08:30 - IFR RT
+
+DTSTART:20260727T063000Z
+
+DTEND:20260727T070000Z
+
+SUMMARY:Austrian Aviation Training GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

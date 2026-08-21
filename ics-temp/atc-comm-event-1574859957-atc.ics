@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR Branch Karlovy Vary//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20191127T130557Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR Branch Karlovy Vary 
+
+ 
+ \nSi Zhixin : 16-03-1999\nHan Qi : 29-04-1997\nLiu Shiyu : 05-04-1998\nDu Ruilin : 16-11-1997\nZhang Yonghao : 04-06-1998\nLiu Dong : 08-12-1997
+
+DTSTART:20191220T080000Z
+
+DTEND:20191220T110000Z
+
+SUMMARY:F AIR Branch Karlovy Vary - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

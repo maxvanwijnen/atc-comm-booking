@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//simplon air//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251220T094707Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: simplon air Candidate: cheula giacomo agostino - 1981-02-09 - 2025 12 23 12:00 - VFR RT
+
+DTSTART:20251223T110000Z
+
+DTEND:20251223T113000Z
+
+SUMMARY:simplon air - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

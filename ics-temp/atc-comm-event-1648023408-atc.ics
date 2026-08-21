@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aeroclub Maritime//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220323T091648Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aeroclub Maritime Candidate: Pavlo Fedoriak - 1985-11-11 - 2022 03 28 13:30 - VFR RT
+
+DTSTART:20220328T113000Z
+
+DTEND:20220328T120000Z
+
+SUMMARY:Aeroclub Maritime - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

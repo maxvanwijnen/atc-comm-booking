@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Austrian Aviation Training GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260721T090431Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Austrian Aviation Training GmbH Candidate: Muhammad Noor Syahmi Bin Noorrashid - 2004-12-27 - 2026 07 25 09:00 - IFR RT
+
+DTSTART:20260725T070000Z
+
+DTEND:20260725T073000Z
+
+SUMMARY:Austrian Aviation Training GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

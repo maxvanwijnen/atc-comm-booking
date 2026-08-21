@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aviation Accademy Austria//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20231003T142108Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aviation Accademy Austria Candidate: Gabriel Leo Obletter - 2001-01-15 - 2023 10 11 15:30 - IFR RT
+
+DTSTART:20231011T133000Z
+
+DTEND:20231011T140000Z
+
+SUMMARY:Aviation Accademy Austria - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

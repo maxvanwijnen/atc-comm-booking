@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Punitzflug//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200912T180816Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Punitzflug 
+
+ 
+ \nMichael Schnalzer : 26-01-2000
+
+DTSTART:20200919T073000Z
+
+DTEND:20200919T080000Z
+
+SUMMARY:Punitzflug - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

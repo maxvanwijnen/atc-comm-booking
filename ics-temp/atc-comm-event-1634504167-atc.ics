@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Prepair.cloud//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211017T205607Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Prepair.cloud \ntest tijdverschil : 06-09-1989
+
+DTSTART:20211111T080000Z
+
+DTEND:20211111T083000Z
+
+SUMMARY:Prepair.cloud - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

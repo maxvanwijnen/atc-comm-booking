@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-Communication//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210829T105633Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: ATC-Communication \nRoger Mulckey : 07-07-1972
+
+DTSTART:20210908T080000Z
+
+DTEND:20210908T083000Z
+
+SUMMARY:ATC-Communication - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//European Flight Training//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210118T013155Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: European Flight Training \nLourenco Raposo : 21-06-2001
+
+DTSTART:20210122T120000Z
+
+DTEND:20210122T123000Z
+
+SUMMARY:European Flight Training - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

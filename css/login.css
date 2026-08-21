@@ -1,0 +1,183 @@
+.loginWrapper {
+	margin: 20px auto;
+	min-height: 500px;
+	width: 800px;
+
+	background: white;
+	-webkit-box-shadow: 0px 0px 32px 8px rgba(0,0,0,0.2); 
+box-shadow: 0px 0px 32px 8px rgba(0,0,0,0.2);
+}
+
+
+
+.loginWrapper form input {
+    padding: 15px;
+    margin:4px auto 20px 0px;
+    border: 1px solid #006d9e;
+    background: white;
+    width: calc(100% - 100px);
+    color: #000000;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.loginFormWrapper form label {
+	margin-top:20px;
+	display: block;
+	width: calc(100% - 100px);
+	margin:4px auto 5px 0px;
+	font-weight: bold;
+}
+
+.statusMessageBox {
+    padding: 20px;
+    border-radius: 5px;
+    background: #28a745;
+    width: 80%;
+    /* margin-top: 20px; */
+    margin: 10px auto;
+    color: white;
+    box-sizing: border-box;
+    text-align: center;
+}
+.good {
+	background-color: #28a745;
+}
+.bad {
+	background-color:#dc3545;
+}
+
+.loginFormWrapper {
+	width: 100%;
+	display: flex;
+	flex-direction:row;
+	height: 100%;
+}
+.loginFormWrapper form {
+	width: 400px;
+	min-height: 500px;
+	margin-top:30px;
+	box-sizing: border-box;
+	padding:0px 20px 20px 20px;
+	flex-grow: 0;
+}
+.loginFormWrapper form h2 {
+	margin-top:0px;
+	margin-bottom: 20px;
+	}
+.loginFormWrapper div.image {
+flex-grow: 1;
+
+    background-size: cover;
+    background-position: center;
+    background-image: url(/images/spl_tower_schemer.jpg);
+}
+.loginFormWrapper form select {
+	padding: 15px;
+    margin: 10px 8%;
+    border: 1px solid #006d9e;
+    background: white;
+    width: 84%;
+    color: #000000;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.loginFormWrapper form input[type=submit] {
+	padding: 15px;
+    background: #006d9e;
+    color: white;
+    font-size: 1.1em;
+    margin-top:20px;
+
+    border-radius: 3px;
+    border: 0px;
+    width: calc(100% - 100px);
+
+
+}
+
+
+
+
+
+
+
+
+.createAccountText a {
+	color:#006d9e;
+	text-decoration: none;
+	margin-bottom: 30px;
+}
+
+.createAccountText {
+	margin-bottom: 20px;
+}
+
+.forgotPasswordText {
+	margin-top: -8px;
+	margin-bottom: 20px;
+	width: calc(100% - 100px);
+	text-align: right;
+}
+
+.forgotPasswordText a,
+.backToLoginText a,
+.secondaryActionText a {
+	color:#006d9e;
+	text-decoration: none;
+}
+
+.helperText {
+	width: calc(100% - 100px);
+	margin: 0px 0px 20px 0px;
+	line-height: 1.5;
+}
+
+.secondaryActionText {
+	width: calc(100% - 100px);
+	margin-top: 10px;
+	line-height: 1.5;
+}
+
+.backToLoginText {
+	width: calc(100% - 100px);
+	margin-top: 20px;
+}
+
+.password-requirements {
+	width: calc(100% - 100px);
+	margin-top: -8px;
+	margin-bottom: 14px;
+	font-size: 0.85em;
+	line-height: 1.5;
+}
+
+.password-requirements .requirement {
+	padding: 2px 0;
+	color: #666;
+}
+
+.password-requirements .requirement.valid,
+.password-match.valid {
+	color: #1e7e34;
+}
+
+.password-requirements .requirement.invalid,
+.password-match.invalid {
+	color: #b8860b;
+}
+
+.password-match {
+	width: calc(100% - 100px);
+	margin-top: -8px;
+	margin-bottom: 14px;
+	font-size: 0.85em;
+	font-weight: 500;
+}
+
+.loginWrapper input {
+	margin-bottom: 20px;
+	width: 300px;
+	padding:20px;
+}

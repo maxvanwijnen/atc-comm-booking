@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250513T133206Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR, s.r.o. Candidate: Petr Veselý - 1983-06-13 - 2025 05 26 10:30 - VFR RT
+
+DTSTART:20250526T083000Z
+
+DTEND:20250526T090000Z
+
+SUMMARY:F AIR, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

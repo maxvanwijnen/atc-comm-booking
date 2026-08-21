@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Czech Aviation FC s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20221105T135217Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Czech Aviation FC s.r.o. Candidate: Ondrej Golasowski - 2005-12-14 - 2022 11 21 09:00 - VFR RT
+
+DTSTART:20221121T080000Z
+
+DTEND:20221121T083000Z
+
+SUMMARY:Czech Aviation FC s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

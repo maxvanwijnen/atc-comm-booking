@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//EPST BV//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200707T084012Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: EPST BV 
+
+ 
+ \nMartijn Breugelmans : 27-02-1996\nMartijn Breugelmans : 27-02-1996
+
+DTSTART:20200714T080000Z
+
+DTEND:20200714T090000Z
+
+SUMMARY:EPST BV - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

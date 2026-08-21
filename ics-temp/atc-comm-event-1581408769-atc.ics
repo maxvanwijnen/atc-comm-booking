@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR Branch Karlovy Vary//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200211T081249Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR Branch Karlovy Vary 
+
+ 
+ \nYao Zhuang : 07-07-1994\nXiang Xiang : 15-09-1995\nSong Xinrong : 16-02-1996
+
+DTSTART:20200224T093000Z
+
+DTEND:20200224T110000Z
+
+SUMMARY:F AIR Branch Karlovy Vary - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

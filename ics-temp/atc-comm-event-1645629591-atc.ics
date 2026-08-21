@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Naoko Nakamura (Avilu)//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220223T161951Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Naoko Nakamura (Avilu) Candidate: Naoko Nakamura - 1978-02-05 - 2022 02 24 11:00 - VFR RT
+
+DTSTART:20220224T100000Z
+
+DTEND:20220224T103000Z
+
+SUMMARY:Naoko Nakamura (Avilu) - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

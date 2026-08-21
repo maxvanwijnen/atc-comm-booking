@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Executive Flight//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210728T073130Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Executive Flight \nWil van Rijn : 06-06-1965\nBerthus Cornelis van de Wetering : 21-11-1996\nPablo Pinto Santos : 26-09-1994
+
+DTSTART:20210805T070000Z
+
+DTEND:20210805T083000Z
+
+SUMMARY:Executive Flight - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

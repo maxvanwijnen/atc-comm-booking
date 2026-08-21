@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//JetForTrip s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241018T164159Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: JetForTrip s.r.o. Candidate: Petr Frolík - 1982-12-03 - 2024 10 20 17:00 - VFR RT
+
+DTSTART:20241020T150000Z
+
+DTEND:20241020T153000Z
+
+SUMMARY:JetForTrip s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

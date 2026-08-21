@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Blue Sky Aviation s. r. o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200318T094054Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Blue Sky Aviation s. r. o. 
+
+ 
+ \nAlexandru Veverita : 02-06-1987
+
+DTSTART:20200324T080000Z
+
+DTEND:20200324T083000Z
+
+SUMMARY:Blue Sky Aviation s. r. o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

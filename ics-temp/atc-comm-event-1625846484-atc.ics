@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly-West GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210709T160124Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly-West GmbH \nPhilippe Calame : 28-05-1967
+
+DTSTART:20210720T070000Z
+
+DTEND:20210720T073000Z
+
+SUMMARY:Fly-West GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

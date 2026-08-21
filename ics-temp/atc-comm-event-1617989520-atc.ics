@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Klaus Wunderlich//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210409T173200Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Klaus Wunderlich \nKlaus Wunderlich : 22-01-1980
+
+DTSTART:20210414T090000Z
+
+DTEND:20210414T093000Z
+
+SUMMARY:Klaus Wunderlich - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

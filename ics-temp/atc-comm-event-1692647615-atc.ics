@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Lukair //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230821T215335Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Lukair  Candidate: Jacob Thomas Krogh von Steensen-Bach - 1986-03-28 - 2023 08 30 09:00 - VFR RT
+
+DTSTART:20230830T070000Z
+
+DTEND:20230830T073000Z
+
+SUMMARY:Lukair  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

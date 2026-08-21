@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-Communication//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250429T132117Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: ATC-Communication Candidate: Nick Strikker - 1992-05-23 - 2025 05 19 15:00 - IFR RT
+
+DTSTART:20250519T130000Z
+
+DTEND:20250519T133000Z
+
+SUMMARY:ATC-Communication - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

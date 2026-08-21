@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Blue Sky Aviation s. r. o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200603T142213Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Blue Sky Aviation s. r. o. 
+
+ 
+ \nOndřej Laurin : 27-07-1998
+
+DTSTART:20200615T130000Z
+
+DTEND:20200615T133000Z
+
+SUMMARY:Blue Sky Aviation s. r. o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

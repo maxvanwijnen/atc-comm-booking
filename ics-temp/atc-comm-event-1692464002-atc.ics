@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Michael Appenzeller//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230819T185322Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Michael Appenzeller Candidate: Michael Appenzeller - 1976-12-10 - 2023 08 30 09:00 - IFR RT
+
+DTSTART:20230830T070000Z
+
+DTEND:20230830T073000Z
+
+SUMMARY:Michael Appenzeller - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

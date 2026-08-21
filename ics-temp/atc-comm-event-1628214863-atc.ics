@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//European Flight Training//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210806T015423Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: European Flight Training \nZeyad Hisham Farouk Fathallah : 19-12-1998
+
+DTSTART:20210825T093000Z
+
+DTEND:20210825T100000Z
+
+SUMMARY:European Flight Training - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

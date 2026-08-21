@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alan Seidl//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260819T145543Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alan Seidl Candidate: Alan Seidl - 1984-05-23 - 2026 08 22 09:00 - VFR RT
+
+DTSTART:20260822T070000Z
+
+DTEND:20260822T073000Z
+
+SUMMARY:Alan Seidl - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

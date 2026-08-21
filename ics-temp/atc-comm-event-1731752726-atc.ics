@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Swisshelicopter//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241116T112526Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Swisshelicopter Candidate: PATRICK CRIVELLI - 10-12-1995 - 2024 11 21 10:00 - VFR RT
+
+DTSTART:20241121T090000Z
+
+DTEND:20241121T093000Z
+
+SUMMARY:Swisshelicopter - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

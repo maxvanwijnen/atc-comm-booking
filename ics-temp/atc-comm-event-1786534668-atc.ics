@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-Communication//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260812T133748Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: ATC-Communication Candidate: richard meinders - 2023-08-11 - 2026 08 20 08:00 - VFR RT
+
+DTSTART:20260820T060000Z
+
+DTEND:20260820T063000Z
+
+SUMMARY:ATC-Communication - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

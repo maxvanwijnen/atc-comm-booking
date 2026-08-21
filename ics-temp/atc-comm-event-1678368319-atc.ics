@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Kam Air //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230309T142519Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Kam Air  Candidate: Hassibullah Hassib  - 1980-03-21 - 2023 03 14 13:30 - IFR RT
+
+DTSTART:20230314T123000Z
+
+DTEND:20230314T130000Z
+
+SUMMARY:Kam Air  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

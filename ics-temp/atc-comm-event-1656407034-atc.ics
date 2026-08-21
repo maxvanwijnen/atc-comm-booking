@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Marco Piscitelli//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220628T110354Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Marco Piscitelli Candidate: MARCO PISCITELLI - 1981-04-13 - 2022 07 05 11:30 - VFR RT
+
+DTSTART:20220705T093000Z
+
+DTEND:20220705T100000Z
+
+SUMMARY:Marco Piscitelli - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

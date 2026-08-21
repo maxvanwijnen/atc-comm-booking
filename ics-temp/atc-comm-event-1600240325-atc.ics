@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Blue Sky Aviation//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200916T071205Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Blue Sky Aviation 
+
+ 
+ \nMichael Gaspar : 31-10-1999
+
+DTSTART:20200924T123000Z
+
+DTEND:20200924T130000Z
+
+SUMMARY:Blue Sky Aviation - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

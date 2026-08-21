@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Swiss Helicopter//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260121T080401Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Swiss Helicopter Candidate: Christian - 1977-09-18 - 2026 01 25 09:00 - VFR RT
+
+DTSTART:20260125T080000Z
+
+DTEND:20260125T083000Z
+
+SUMMARY:Swiss Helicopter - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

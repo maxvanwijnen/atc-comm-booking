@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//European Flight Training//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210106T140212Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: European Flight Training \nEmircan Sadak : 06-10-1997
+
+DTSTART:20210108T150000Z
+
+DTEND:20210108T153000Z
+
+SUMMARY:European Flight Training - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

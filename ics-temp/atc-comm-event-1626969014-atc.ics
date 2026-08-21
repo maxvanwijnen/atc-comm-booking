@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Czech Aviation FC s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210722T155014Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Czech Aviation FC s.r.o. \nFilip Cervinka  : 27-02-1971
+
+DTSTART:20210805T063000Z
+
+DTEND:20210805T070000Z
+
+SUMMARY:Czech Aviation FC s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

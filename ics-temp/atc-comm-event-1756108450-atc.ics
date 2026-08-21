@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-Communication//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250825T095410Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: ATC-Communication Candidate: Emanuele Mirabelli - 2008-11-10 - 2025 09 02 08:30 - VFR RT
+
+DTSTART:20250902T063000Z
+
+DTEND:20250902T070000Z
+
+SUMMARY:ATC-Communication - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

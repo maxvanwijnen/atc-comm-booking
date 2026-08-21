@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Absolute Pilots GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250626T181926Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Absolute Pilots GmbH Candidate: Stefan Duller - 1971-01-20 - 2025 07 09 10:30 - IFR RT
+
+DTSTART:20250709T083000Z
+
+DTEND:20250709T090000Z
+
+SUMMARY:Absolute Pilots GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

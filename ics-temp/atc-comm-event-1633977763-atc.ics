@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211011T184243Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu  \nJuan Claudio Balzaretti : 10-02-1983
+
+DTSTART:20211021T080000Z
+
+DTEND:20211021T083000Z
+
+SUMMARY:Avilu  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

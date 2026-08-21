@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Pilot Flight Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210928T133238Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Pilot Flight Academy \nLuuk Cornelis Nicolaas Beers : 15-01-1995\nLuuk Cornelis Nicolaas Beers : 15-01-1995
+
+DTSTART:20210930T130000Z
+
+DTEND:20210930T140000Z
+
+SUMMARY:Pilot Flight Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

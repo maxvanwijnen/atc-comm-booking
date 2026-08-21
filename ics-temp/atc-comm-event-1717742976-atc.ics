@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Lapus Sagl//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240607T084936Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Lapus Sagl Candidate: Daniele Wälti - 1970-07-01 - 2024 06 19 11:00 - IFR RT
+
+DTSTART:20240619T090000Z
+
+DTEND:20240619T093000Z
+
+SUMMARY:Lapus Sagl - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-COMM//Exam booking//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20201124T111923Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DTSTART:20201221T133000Z
+
+DTEND:20201221T140000Z
+
+SUMMARY:ATC-COMM Exams
+
+DESCRIPTION:Kandidaten\ntest : 1989-06-09 
+
+DESCRIPTION:Please use this link to join the meeting http://join.skype.com/invite/aU5b7zeVeAKG
+
+END:VEVENT
+
+END:VCALENDAR

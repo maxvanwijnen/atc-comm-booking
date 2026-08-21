@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Absolute Pilots GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250104T024835Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Absolute Pilots GmbH Candidate: Nils HOREIS - 2007-07-05 - 2025 01 10 09:00 - IFR RT
+
+DTSTART:20250110T080000Z
+
+DTEND:20250110T083000Z
+
+SUMMARY:Absolute Pilots GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

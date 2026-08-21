@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR Branch Karlovy Vary//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20191222T132444Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR Branch Karlovy Vary 
+
+ 
+ \nLiu Shiyu : 05-04-1998
+
+DTSTART:20200110T123000Z
+
+DTEND:20200110T130000Z
+
+SUMMARY:F AIR Branch Karlovy Vary - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

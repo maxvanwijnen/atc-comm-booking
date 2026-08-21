@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flugsportzentrum Spitzerberg//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241105T235626Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flugsportzentrum Spitzerberg Candidate: Tristan SLESAK - 2006-10-06 - 2024 11 28 16:00 - IFR RT
+
+DTSTART:20241128T150000Z
+
+DTEND:20241128T153000Z
+
+SUMMARY:Flugsportzentrum Spitzerberg - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

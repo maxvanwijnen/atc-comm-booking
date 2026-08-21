@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Student//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210605T093817Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Student \nThilo Altenhoener : 28-11-1992
+
+DTSTART:20210617T080000Z
+
+DTEND:20210617T083000Z
+
+SUMMARY:Student - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

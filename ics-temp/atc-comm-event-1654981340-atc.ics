@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220611T230220Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu Candidate: Francesco Ruffo di Calabria - 1984-06-14 - 2022 06 16 11:00 - IFR RT
+
+DTSTART:20220616T090000Z
+
+DTEND:20220616T093000Z
+
+SUMMARY:Avilu - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

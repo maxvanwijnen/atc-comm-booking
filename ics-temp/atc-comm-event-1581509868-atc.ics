@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//honza.m@flyforfun.cz//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200212T121748Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: honza.m@flyforfun.cz 
+
+ 
+ \nAhmad Al Jabari : 17-10-1998
+
+DTSTART:20200224T080000Z
+
+DTEND:20200224T083000Z
+
+SUMMARY:honza.m@flyforfun.cz - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

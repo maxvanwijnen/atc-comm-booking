@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//takeoffprojecten//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230728T115048Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: takeoffprojecten Candidate: Jason Brard - 1990-12-01 - 2023 08 01 08:30 - VFR RT
+
+DTSTART:20230801T063000Z
+
+DTEND:20230801T070000Z
+
+SUMMARY:takeoffprojecten - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

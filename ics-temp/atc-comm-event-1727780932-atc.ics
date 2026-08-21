@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241001T130852Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu Candidate: Hans Ulrich Zbinden - 1958-05-06 - 2024 10 08 16:00 - VFR RT
+
+DTSTART:20241008T140000Z
+
+DTEND:20241008T143000Z
+
+SUMMARY:Avilu - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

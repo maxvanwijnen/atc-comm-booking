@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Meijer Beheer//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210907T161447Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Meijer Beheer \ncornelis meijer : 20-10-1949
+
+DTSTART:20210914T083000Z
+
+DTEND:20210914T090000Z
+
+SUMMARY:Meijer Beheer - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

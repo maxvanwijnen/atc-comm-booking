@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//mediasave.ch//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210926T101331Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: mediasave.ch \nDavid Corrêa : 17-11-1986
+
+DTSTART:20211013T123000Z
+
+DTEND:20211013T130000Z
+
+SUMMARY:mediasave.ch - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Swiss Helicopter SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250320T191737Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Swiss Helicopter SA Candidate: Patrick Mafferetti - 1987-07-15 - 2025 03 30 09:00 - VFR RT
+
+DTSTART:20250330T070000Z
+
+DTEND:20250330T073000Z
+
+SUMMARY:Swiss Helicopter SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

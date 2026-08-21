@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly For Fun, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210817T093822Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly For Fun, s.r.o. \nBehroz Javed : 20-08-1982
+
+DTSTART:20210818T070000Z
+
+DTEND:20210818T073000Z
+
+SUMMARY:Fly For Fun, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

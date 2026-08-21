@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly For Fun, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210204T143049Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly For Fun, s.r.o. \nRadek Zeman : 04-03-1988
+
+DTSTART:20210210T143000Z
+
+DTEND:20210210T150000Z
+
+SUMMARY:Fly For Fun, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

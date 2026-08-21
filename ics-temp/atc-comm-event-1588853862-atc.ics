@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aviatický klub s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200507T121742Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aviatický klub s.r.o. 
+
+ 
+ \nGeorgios Amfilochios : 05-08-1978
+
+DTSTART:20200512T130000Z
+
+DTEND:20200512T133000Z
+
+SUMMARY:Aviatický klub s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

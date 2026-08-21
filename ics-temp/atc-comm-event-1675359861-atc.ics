@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//European Flight Training//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230202T184421Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: European Flight Training Candidate: Valentin Del Senor - 1999-12-19 - 2023 02 06 11:30 - VFR RT
+
+DTSTART:20230206T103000Z
+
+DTEND:20230206T110000Z
+
+SUMMARY:European Flight Training - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

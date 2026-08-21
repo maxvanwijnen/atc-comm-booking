@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Pedretti Gunella Joel//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230718T095653Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Pedretti Gunella Joel Candidate: joel Pedretti Gunella - 1991-23-02 - 2023 07 19 09:30 - IFR RT
+
+DTSTART:20230719T073000Z
+
+DTEND:20230719T080000Z
+
+SUMMARY:Pedretti Gunella Joel - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

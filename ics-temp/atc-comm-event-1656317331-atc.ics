@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Tomáš Havryluk//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220627T100851Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Tomáš Havryluk Candidate: Tomáš Havryluk - 1981-05-11 - 2022 07 05 14:00 - VFR RT
+
+DTSTART:20220705T120000Z
+
+DTEND:20220705T123000Z
+
+SUMMARY:Tomáš Havryluk - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

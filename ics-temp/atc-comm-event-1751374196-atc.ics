@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-Communication//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250701T144956Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: ATC-Communication Candidate: Nguyen Duy Nien - 2006-06-22 - 2025 07 09 11:30 - VFR RT
+
+DTSTART:20250709T093000Z
+
+DTEND:20250709T100000Z
+
+SUMMARY:ATC-Communication - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250915T120945Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR, s.r.o. Candidate: Yehor Bordusov - 2005-06-06 - 2025 09 22 15:30 - VFR RT
+
+DTSTART:20250922T133000Z
+
+DTEND:20250922T140000Z
+
+SUMMARY:F AIR, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

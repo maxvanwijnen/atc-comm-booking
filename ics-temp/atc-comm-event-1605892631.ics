@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-COMM//Exam booking//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20201120T171711Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DTSTART:20201202T070000Z
+
+DTEND:20201202T100000Z
+
+SUMMARY:ATC-COMM Exams
+
+DESCRIPTION:Kandidaten\nSebastiao Perestrello de Vasconcellos de Lancastre : 1995-07-24\nSebastiao Perestrello de Vasconcellos de Lancastre : 1995-07-24\nGonçalo Alexandre Oliveira Rosa : 2000-06-24\nGonçalo Alexandre Oliveira Rosa : 2000-06-24\nRodolfo Correia Rodrigues : 1991-01-02\nRodolfo Correia Rodrigues : 1991-01-02
+
+END:VEVENT
+
+END:VCALENDAR

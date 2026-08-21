@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Prepair.cloud//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20191115T202146Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION: Kandidaten
+ \nMax van Wijnen : 09-06-1989
+
+DTSTART:20191205T060000Z
+
+DTEND:20191205T063000Z
+
+SUMMARY:Prepair.cloud//Remote examen
+
+END:VEVENT
+
+END:VCALENDAR

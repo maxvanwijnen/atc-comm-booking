@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//AeroLocarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230604T074555Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: AeroLocarno Candidate: Francesco Marani - 1986-12-15 - 2023 06 13 15:30 - VFR RT
+
+DTSTART:20230613T133000Z
+
+DTEND:20230613T140000Z
+
+SUMMARY:AeroLocarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

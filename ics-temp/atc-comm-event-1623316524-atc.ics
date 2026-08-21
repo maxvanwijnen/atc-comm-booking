@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Punitzflug//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210610T091524Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Punitzflug \nSebastian Eggarter : 11-03-1996
+
+DTSTART:20210617T073000Z
+
+DTEND:20210617T080000Z
+
+SUMMARY:Punitzflug - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

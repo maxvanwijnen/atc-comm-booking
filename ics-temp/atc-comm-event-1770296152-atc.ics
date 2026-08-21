@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly EPT Spain //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260205T135552Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly EPT Spain  Candidate: Ashwin Moyene - 1963-04-05 - 2026 02 20 09:30 - VFR RT
+
+DTSTART:20260220T083000Z
+
+DTEND:20260220T090000Z
+
+SUMMARY:Fly EPT Spain  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

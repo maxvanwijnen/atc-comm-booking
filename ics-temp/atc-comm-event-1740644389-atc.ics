@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//aerolocarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250227T091949Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: aerolocarno Candidate: Daniele Foti - 1991-12-24 - 2025 02 27 11:00 - VFR RT
+
+DTSTART:20250227T100000Z
+
+DTEND:20250227T103000Z
+
+SUMMARY:aerolocarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260322T004530Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu  Candidate: Jonathan Glavan - 1983-09-19 - 2026 03 31 10:30 - VFR RT
+
+DTSTART:20260331T083000Z
+
+DTEND:20260331T090000Z
+
+SUMMARY:Avilu  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly For Fun, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210303T112225Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly For Fun, s.r.o. \nFlaišhans Lukáš : 10-09-1983
+
+DTSTART:20210325T143000Z
+
+DTEND:20210325T150000Z
+
+SUMMARY:Fly For Fun, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

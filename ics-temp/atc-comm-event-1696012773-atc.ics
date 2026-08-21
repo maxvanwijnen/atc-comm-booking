@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Volantis Advisory s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230929T203933Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Volantis Advisory s.r.o. Candidate: Jennifer Kral - 2006-1-3 - 2023 10 04 09:00 - VFR RT
+
+DTSTART:20231004T070000Z
+
+DTEND:20231004T073000Z
+
+SUMMARY:Volantis Advisory s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

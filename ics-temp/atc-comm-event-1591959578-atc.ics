@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aviatický klub s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200612T105938Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aviatický klub s.r.o. 
+
+ 
+ \nDmytro Pykhtin : 06-05-1994
+
+DTSTART:20200618T080000Z
+
+DTEND:20200618T083000Z
+
+SUMMARY:Aviatický klub s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

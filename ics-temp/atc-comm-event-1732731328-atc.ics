@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilù//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241127T191528Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilù Candidate: Sebastiano Silvio Prospero - 2005-04-08 - 2024 12 02 13:30 - VFR RT
+
+DTSTART:20241202T123000Z
+
+DTEND:20241202T130000Z
+
+SUMMARY:Avilù - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

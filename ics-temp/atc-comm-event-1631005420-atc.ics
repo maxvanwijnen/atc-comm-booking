@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alpha Aviation s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210907T090340Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alpha Aviation s.r.o. \nSimon Vostry : 17-12-1978
+
+DTSTART:20210915T093000Z
+
+DTEND:20210915T100000Z
+
+SUMMARY:Alpha Aviation s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

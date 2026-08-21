@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Volantis Advisory s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250306T132103Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Volantis Advisory s.r.o. Candidate: Carl Muies - 1986-06-24 - 2025 03 19 11:00 - VFR RT
+
+DTSTART:20250319T100000Z
+
+DTEND:20250319T103000Z
+
+SUMMARY:Volantis Advisory s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

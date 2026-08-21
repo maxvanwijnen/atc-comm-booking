@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//EPST BV//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210422T103516Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: EPST BV \nBram Willem Gabriel Ketelaars : 06-12-1998\nBram Willem Gabriel Ketelaars : 06-12-1998
+
+DTSTART:20210423T140000Z
+
+DTEND:20210423T150000Z
+
+SUMMARY:EPST BV - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

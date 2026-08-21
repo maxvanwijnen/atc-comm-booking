@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//AeroLocarno Martin Fuchs//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211005T102434Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: AeroLocarno Martin Fuchs \nMartin John Spencer Fuchs : 09-07-1963
+
+DTSTART:20211014T073000Z
+
+DTEND:20211014T080000Z
+
+SUMMARY:AeroLocarno Martin Fuchs - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

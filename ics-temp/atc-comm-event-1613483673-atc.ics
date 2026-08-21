@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//EPST BV//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210216T135433Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: EPST BV \nJasper Antonius Michäel Heeren  : 21-09-1995\nJasper Antonius Michäel Heeren  : 21-09-1995
+
+DTSTART:20210301T080000Z
+
+DTEND:20210301T090000Z
+
+SUMMARY:EPST BV - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

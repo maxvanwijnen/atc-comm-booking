@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly for fun//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260403T100105Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly for fun Candidate: Sojung Park - 1992-12-17 - 2026 04 09 10:00 - VFR RT
+
+DTSTART:20260409T080000Z
+
+DTEND:20260409T083000Z
+
+SUMMARY:Fly for fun - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220505T145230Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy s.r.o. Candidate: Ghanm Boughanmi - 2000-09-10 - 2022 05 10 10:00 - VFR RT
+
+DTSTART:20220510T080000Z
+
+DTEND:20220510T083000Z
+
+SUMMARY:Flying Academy s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

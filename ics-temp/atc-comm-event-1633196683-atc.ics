@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//sanctus tan//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211002T174443Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: sanctus tan \nSebastiaan Tan : 02-12-1988
+
+DTSTART:20211011T070000Z
+
+DTEND:20211011T073000Z
+
+SUMMARY:sanctus tan - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

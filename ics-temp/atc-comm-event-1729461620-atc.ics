@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Absolute Pilots GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241021T000020Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Absolute Pilots GmbH Candidate: Sandi Grubelic - 1996-10-13 - 2024 11 04 09:00 - IFR RT
+
+DTSTART:20241104T080000Z
+
+DTEND:20241104T083000Z
+
+SUMMARY:Absolute Pilots GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

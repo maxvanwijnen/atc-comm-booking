@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251209T095940Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu Candidate: Lucrezia Valle Barbero - 1997-03-21 - 2025 12 18 11:00 - VFR RT
+
+DTSTART:20251218T100000Z
+
+DTEND:20251218T103000Z
+
+SUMMARY:Avilu - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

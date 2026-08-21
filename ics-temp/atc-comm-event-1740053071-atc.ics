@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//OSM Aviation Academy //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250220T130431Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: OSM Aviation Academy  Candidate: thomas bruijning - 2004-02-27 - 2025 03 05 09:00 - IFR RT
+
+DTSTART:20250305T080000Z
+
+DTEND:20250305T083000Z
+
+SUMMARY:OSM Aviation Academy  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

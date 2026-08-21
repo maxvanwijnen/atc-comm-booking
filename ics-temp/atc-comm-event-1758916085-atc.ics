@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//I'm a student @FlyForFun doing ULL(A) Lisence//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250926T214805Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: I'm a student @FlyForFun doing ULL(A) Lisence Candidate: Mohamed Essam Abdelhay Shaaban Shahwan - 2008-03-01 - 2025 09 28 09:30 - VFR RT
+
+DTSTART:20250928T073000Z
+
+DTEND:20250928T080000Z
+
+SUMMARY:I'm a student @FlyForFun doing ULL(A) Lisence - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

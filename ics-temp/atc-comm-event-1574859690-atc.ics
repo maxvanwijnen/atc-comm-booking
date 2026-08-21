@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//F AIR Branch Karlovy Vary//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20191127T130130Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: F AIR Branch Karlovy Vary 
+
+ 
+ \nGeng Jintao : 12-09-1998\nZhu Hao : 24-03-1998\nXu Tongjin : 03-11-1998\nZhang Hurong : 11-08-1998\nLi Wenhao : 05-08-1999\nZhang Mingcong : 26-03-1999
+
+DTSTART:20191218T080000Z
+
+DTEND:20191218T110000Z
+
+SUMMARY:F AIR Branch Karlovy Vary - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

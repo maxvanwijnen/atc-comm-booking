@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Jet Aviation //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210417T100344Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Jet Aviation  \nVolodymyr Chkan : 30-05-1971
+
+DTSTART:20210420T100000Z
+
+DTEND:20210420T103000Z
+
+SUMMARY:Jet Aviation  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

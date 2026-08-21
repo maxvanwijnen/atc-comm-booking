@@ -1,0 +1,83 @@
+.formWrapper {
+	margin: 20px auto;
+	min-height: 500px;
+	max-width: 1000px;
+	padding: 0px 0px 0px 0px;
+	background: white;
+	-webkit-box-shadow: 0px 0px 32px 8px rgba(0,0,0,0.2); 
+	box-shadow: 0px 0px 32px 8px rgba(0,0,0,0.2);
+}
+
+.bookingFormWrapper {
+	width: 100%;
+	display: flex;
+	flex-direction:row;
+}
+.bookingFormWrapper form {
+	width: 400px;
+	margin-top:30px;
+	box-sizing: border-box;
+	padding:0px 20px 20px 20px;
+	flex-grow: 0;
+}
+.bookingFormWrapper form h2 {
+	margin-top:0px;
+	margin-bottom: 20px;
+	}
+.bookingFormWrapper > div {
+flex-grow: 1;
+
+    background-size: cover;
+    background-position: center;
+    background-image: url(/images/spl_tower_schemer.jpg);
+}
+.bookingFormWrapper form select {
+	padding: 15px;
+    margin: 10px 8%;
+    border: 1px solid #006d9e;
+    background: white;
+    width: 84%;
+    color: #000000;
+    appearance: none;
+    -webkit-appearance: none;
+}
+
+.bookingFormWrapper form input[type=submit] {
+	padding: 15px;
+    background: #006d9e;
+    color: white;
+    font-size: 1.1em;
+    margin-top:20px;
+    margin-left: 8%;
+    margin-right: 8%;
+    border-radius: 3px;
+    border: 0px;
+    width: 84%;
+
+
+}
+
+.bookingFormWrapper form label {
+	width: 84%;
+	margin-top:16px;
+	margin-left:8%;
+	margin-right: 8%;
+	display: block;
+}
+
+#studentEndTimeDisplay {
+	padding: 15px;
+	margin: 10px 8%;
+	border: 1px solid #006d9e;
+	background: white;
+	width: 84%;
+	color: #666666;
+	box-sizing: border-box;
+}
+
+@media(max-width: 600px) {
+	.bookingFormWrapper form {
+		width:100%;
+
+	}
+}

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230401T141949Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu Candidate: Stefano Maria Profeti - 1962-02-17 - 2023 04 08 09:30 - VFR RT
+
+DTSTART:20230408T073000Z
+
+DTEND:20230408T080000Z
+
+SUMMARY:Avilu - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

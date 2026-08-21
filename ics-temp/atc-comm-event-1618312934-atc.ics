@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Karina Morales//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210413T112214Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Karina Morales \nKarina Morales : 10-12-1976
+
+DTSTART:20210420T150000Z
+
+DTEND:20210420T153000Z
+
+SUMMARY:Karina Morales - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

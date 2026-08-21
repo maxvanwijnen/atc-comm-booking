@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly for fun //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250703T092524Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly for fun  Candidate: Natalia Blin - 2005-03-05 - 2025 07 16 08:30 - VFR RT
+
+DTSTART:20250716T063000Z
+
+DTEND:20250716T070000Z
+
+SUMMARY:Fly for fun  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

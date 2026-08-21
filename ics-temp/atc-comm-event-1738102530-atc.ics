@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Particulier //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250128T231530Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Particulier  Candidate: Orestis Andreas Papaioannou  - 2002-11-27 - 2025 01 30 14:00 - VFR RT
+
+DTSTART:20250130T130000Z
+
+DTEND:20250130T133000Z
+
+SUMMARY:Particulier  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

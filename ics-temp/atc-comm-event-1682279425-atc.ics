@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//My company//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230423T215025Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: My company Candidate: Gianluca Ruggeri - 2000-06-06 - 2023 04 27 11:30 - IFR RT
+
+DTSTART:20230427T093000Z
+
+DTEND:20230427T100000Z
+
+SUMMARY:My company - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

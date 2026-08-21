@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Swiss Helicopter //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260427T164606Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Swiss Helicopter  Candidate: Tommaso Lorenzo Pedrazzini - 2003-06-02 - 2026 04 30 11:30 - VFR RT
+
+DTSTART:20260430T093000Z
+
+DTEND:20260430T100000Z
+
+SUMMARY:Swiss Helicopter  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

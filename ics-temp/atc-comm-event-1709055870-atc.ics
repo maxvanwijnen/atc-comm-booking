@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Jacopo Vismara//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240227T184430Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Jacopo Vismara Candidate: Jacopo Vismara - 2004-02-08 - 2024 03 20 15:30 - VFR RT
+
+DTSTART:20240320T143000Z
+
+DTEND:20240320T150000Z
+
+SUMMARY:Jacopo Vismara - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

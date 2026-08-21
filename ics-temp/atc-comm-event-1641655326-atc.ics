@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+   VERSION:2.0
+
+   PRODID:-//Prepair.cloud//Remote examen//EN
+
+   BEGIN:VEVENT
+
+   DTSTAMP:
+
+   ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+   DESCRIPTION:Vliegschool: Prepair.cloud
+ Candidate: Candidate 2
+1992-02-02
+1642687200
+
+   DTSTART:20220120T130000Z
+
+   DTEND:20220120T133000Z
+
+   SUMMARY:Prepair.cloud - remote examen
+
+   END:VEVENT
+
+   END:VCALENDAR

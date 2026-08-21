@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Dmitrijs Birjukovs//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260819T085658Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Dmitrijs Birjukovs Candidate: Dmitrijs Birjukovs - 1987-10-10 - 2026 08 19 09:30 - VFR RT
+
+DTSTART:20260819T073000Z
+
+DTEND:20260819T080000Z
+
+SUMMARY:Dmitrijs Birjukovs - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

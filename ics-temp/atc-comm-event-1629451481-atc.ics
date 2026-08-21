@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Filip Jasz//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210820T092441Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Filip Jasz \nFilip Jasz : 06-06-1979
+
+DTSTART:20210901T103000Z
+
+DTEND:20210901T110000Z
+
+SUMMARY:Filip Jasz - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

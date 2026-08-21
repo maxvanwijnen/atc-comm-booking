@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly For Fun, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210223T082353Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly For Fun, s.r.o. \nLukáš Hurych : 11-05-1992
+
+DTSTART:20210305T143000Z
+
+DTEND:20210305T150000Z
+
+SUMMARY:Fly For Fun, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

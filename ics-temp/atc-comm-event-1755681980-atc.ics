@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly EPT Spain //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250820T112620Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly EPT Spain  Candidate: Leung, Tsun Hei - 2003-03-17 - 2025 08 21 14:30 - VFR RT
+
+DTSTART:20250821T123000Z
+
+DTEND:20250821T130000Z
+
+SUMMARY:Fly EPT Spain  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

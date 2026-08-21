@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aeroklub Kralupy nad Vltavou, z.s.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210312T115924Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aeroklub Kralupy nad Vltavou, z.s. \nEster Vlčková : 12-12-2004
+
+DTSTART:20210402T100000Z
+
+DTEND:20210402T103000Z
+
+SUMMARY:Aeroklub Kralupy nad Vltavou, z.s. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

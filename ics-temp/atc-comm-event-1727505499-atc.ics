@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Keep Flying//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240928T083819Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Keep Flying Candidate: Pavel Kubovec - 1998-03-19 - 2024 10 15 16:00 - VFR RT
+
+DTSTART:20241015T140000Z
+
+DTEND:20241015T143000Z
+
+SUMMARY:Keep Flying - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

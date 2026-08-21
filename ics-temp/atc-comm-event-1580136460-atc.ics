@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aviatický klub s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200127T144740Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aviatický klub s.r.o. 
+
+ 
+ \nKerem Erden : 15-05-1986
+
+DTSTART:20200204T130000Z
+
+DTEND:20200204T133000Z
+
+SUMMARY:Aviatický klub s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

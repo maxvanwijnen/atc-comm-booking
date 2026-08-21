@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//AeLo Swiss Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250307T151226Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: AeLo Swiss Academy Candidate: Davide Andrea Schauber - 2002-06-19 - 2025 03 12 14:30 - VFR RT
+
+DTSTART:20250312T133000Z
+
+DTEND:20250312T140000Z
+
+SUMMARY:AeLo Swiss Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

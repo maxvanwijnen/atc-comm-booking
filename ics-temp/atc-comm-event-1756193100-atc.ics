@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//calypso trends//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250826T092500Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: calypso trends Candidate: areeful - 2005-05-24 - 2025 08 28 10:00 - VFR RT
+
+DTSTART:20250828T080000Z
+
+DTEND:20250828T083000Z
+
+SUMMARY:calypso trends - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

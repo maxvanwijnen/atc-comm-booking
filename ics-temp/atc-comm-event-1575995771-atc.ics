@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alpha Aviation s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20191210T163611Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alpha Aviation s.r.o. 
+
+ 
+ \nAndrey Gurin  : 04-08-1971
+
+DTSTART:20191218T123000Z
+
+DTEND:20191218T130000Z
+
+SUMMARY:Alpha Aviation s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

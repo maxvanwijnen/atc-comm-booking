@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Punitzflug//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210504T171853Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Punitzflug \nOliver Mulzet : 12-03-1983
+
+DTSTART:20210513T090000Z
+
+DTEND:20210513T093000Z
+
+SUMMARY:Punitzflug - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

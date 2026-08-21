@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Blue Sky Aviation s. r. o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200424T111857Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Blue Sky Aviation s. r. o. 
+
+ 
+ \nMarek Veselý : 23-06-1995
+
+DTSTART:20200507T140000Z
+
+DTEND:20200507T143000Z
+
+SUMMARY:Blue Sky Aviation s. r. o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

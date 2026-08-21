@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//CORflight//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250317T143411Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: CORflight Candidate: Hendrikus Cornelis Bas van Eijsden - 1999-01-05 - 2025 03 19 10:30 - IFR RT
+
+DTSTART:20250319T093000Z
+
+DTEND:20250319T100000Z
+
+SUMMARY:CORflight - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

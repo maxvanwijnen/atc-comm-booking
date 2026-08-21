@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Lion Helicopters s.r.o//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250924T212045Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Lion Helicopters s.r.o Candidate: Mohammed Ahmed Nagi AL-AGI  - 1992-03-11 - 2025 09 28 10:00 - VFR RT
+
+DTSTART:20250928T080000Z
+
+DTEND:20250928T083000Z
+
+SUMMARY:Lion Helicopters s.r.o - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

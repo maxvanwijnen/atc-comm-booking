@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//EPST BV//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211012T114012Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: EPST BV \nJakob Jolke Diede Rex van Dijk : 01-07-1996\nJakob Jolke Diede Rex van Dijk : 01-07-1996
+
+DTSTART:20211014T080000Z
+
+DTEND:20211014T090000Z
+
+SUMMARY:EPST BV - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

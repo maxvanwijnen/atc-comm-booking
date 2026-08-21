@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Ghadeer AL Tamami//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260729T081135Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Ghadeer AL Tamami Candidate: Ghadeer AL Tamami - 1989-04-07 - 2026 07 31 09:30 - VFR RT
+
+DTSTART:20260731T073000Z
+
+DTEND:20260731T080000Z
+
+SUMMARY:Ghadeer AL Tamami - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//JetForTrip s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250926T091522Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: JetForTrip s.r.o. Candidate: Matěj Karpíšek - 1997-12-01 - 2025 09 30 10:00 - VFR RT
+
+DTSTART:20250930T080000Z
+
+DTEND:20250930T083000Z
+
+SUMMARY:JetForTrip s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

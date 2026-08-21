@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Vintage Aviation//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260502T185642Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Vintage Aviation Candidate: Norbert Bayer - 2006-01-26 - 2026 05 07 10:30 - VFR RT
+
+DTSTART:20260507T083000Z
+
+DTEND:20260507T090000Z
+
+SUMMARY:Vintage Aviation - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

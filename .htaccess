@@ -1,0 +1,19 @@
+
+RewriteEngine on
+
+
+RewriteRule ^lpe/([A-Za-z0-9-]+)/([A-Za-z0-9-]+)/?$ index.php?page=lpe&lang=$1&extra=$2 [L]
+RewriteRule ^rt-training/([A-Za-z0-9-]+)/([A-Za-z0-9-]+)/?$ index.php?page=rt-training&lang=$1&extra=$2 [L]
+RewriteRule ^classroom/([A-Za-z0-9-]+)/([A-Za-z0-9-]+)/?$ index.php?page=classroom&lang=$1&extra=$2 [L]
+
+RewriteCond %{REQUEST_URI} !^/docs/privacystatement-nl\.pdf$
+
+RewriteRule ^([A-Za-z0-9-]+)/([A-Za-z0-9-]+)/([A-Za-z0-9-]+)/?$ index.php?page=$1&sub=$2&cat=$3 [L]
+RewriteRule ^([A-Za-z0-9-]+)/([A-Za-z0-9-]+)/?$ index.php?page=$1&sub=$2 [L]
+RewriteRule ^([A-Za-z0-9-]+)/?$ index.php?page=$1 [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-l
+
+RewriteRule ^(.*)$ index.php [L]

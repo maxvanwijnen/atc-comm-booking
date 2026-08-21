@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Nisa Air//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210521T101106Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Nisa Air \nPerttu Kurvinen : 03-11-1982
+
+DTSTART:20210608T070000Z
+
+DTEND:20210608T073000Z
+
+SUMMARY:Nisa Air - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

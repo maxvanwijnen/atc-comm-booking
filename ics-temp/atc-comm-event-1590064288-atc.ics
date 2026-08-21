@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Blue Sky Aviation s. r. o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200521T123128Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Blue Sky Aviation s. r. o. 
+
+ 
+ \nJaroslav Vyboch : 18-12-1988
+
+DTSTART:20200527T140000Z
+
+DTEND:20200527T143000Z
+
+SUMMARY:Blue Sky Aviation s. r. o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

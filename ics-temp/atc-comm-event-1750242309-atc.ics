@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Juraj Mišejka//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250618T122509Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Juraj Mišejka Candidate: Juraj Mišejka - 1998-11-25 - 2025 07 31 09:00 - VFR RT
+
+DTSTART:20250731T070000Z
+
+DTEND:20250731T073000Z
+
+SUMMARY:Juraj Mišejka - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

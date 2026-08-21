@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly For Fun, s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210713T124530Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly For Fun, s.r.o. \nMichal Monoszon : 31-05-1985
+
+DTSTART:20210720T073000Z
+
+DTEND:20210720T080000Z
+
+SUMMARY:Fly For Fun, s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

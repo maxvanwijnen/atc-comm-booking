@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Vintage aviation//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251017T130142Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Vintage aviation Candidate: Kristyna Pacovska - 2003-11-08 - 2025 10 28 14:30 - VFR RT
+
+DTSTART:20251028T133000Z
+
+DTEND:20251028T140000Z
+
+SUMMARY:Vintage aviation - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

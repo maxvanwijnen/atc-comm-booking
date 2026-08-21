@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aerodynamics Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251031T192940Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aerodynamics Academy Candidate: Manvier Singh bansal - 1998-11-11 - 2025 11 11 08:30 - VFR RT
+
+DTSTART:20251111T073000Z
+
+DTEND:20251111T080000Z
+
+SUMMARY:Aerodynamics Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

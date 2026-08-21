@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Volantis Advisory s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230712T141234Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Volantis Advisory s.r.o. Candidate: Mark Sedin - 1997-05-20 - 2023 07 20 11:00 - VFR RT
+
+DTSTART:20230720T090000Z
+
+DTEND:20230720T093000Z
+
+SUMMARY:Volantis Advisory s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

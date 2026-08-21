@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Blue Sky Aviation s. r. o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200709T091039Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Blue Sky Aviation s. r. o. 
+
+ 
+ \nMichal Koblížka : 08-08-1983
+
+DTSTART:20200723T140000Z
+
+DTEND:20200723T143000Z
+
+SUMMARY:Blue Sky Aviation s. r. o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

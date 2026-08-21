@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//DSA a.s.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200220T134854Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: DSA a.s. 
+
+ 
+ \nJakub Hlaváček : 01-04-1985
+
+DTSTART:20200226T140000Z
+
+DTEND:20200226T143000Z
+
+SUMMARY:DSA a.s. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

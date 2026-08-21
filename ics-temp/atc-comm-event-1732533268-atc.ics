@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Harris Hawk spol s r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241125T121428Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Harris Hawk spol s r.o. Candidate: Jónsson, Kristján - 1967-12-06 - 2024 11 28 15:30 - VFR RT
+
+DTSTART:20241128T143000Z
+
+DTEND:20241128T150000Z
+
+SUMMARY:Harris Hawk spol s r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

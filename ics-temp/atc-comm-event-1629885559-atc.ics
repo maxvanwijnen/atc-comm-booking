@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Czech Aviation FC s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210825T095919Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Czech Aviation FC s.r.o. \nDominik Ozdian  : 22-04-1976
+
+DTSTART:20210906T080000Z
+
+DTEND:20210906T083000Z
+
+SUMMARY:Czech Aviation FC s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

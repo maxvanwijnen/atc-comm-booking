@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly-West GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210404T151636Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly-West GmbH \nMarkus Gasser : 17-01-1995
+
+DTSTART:20210412T090000Z
+
+DTEND:20210412T093000Z
+
+SUMMARY:Fly-West GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

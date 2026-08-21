@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Swiss Helicopter//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240610T094307Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Swiss Helicopter Candidate: Mattia Giovanni Zorzi - 2001-12-04 - 2024 06 19 11:00 - VFR RT
+
+DTSTART:20240619T090000Z
+
+DTEND:20240619T093000Z
+
+SUMMARY:Swiss Helicopter - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

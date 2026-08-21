@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//DSA a.s.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200921T135924Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: DSA a.s. 
+
+ 
+ \nSantiago Fernandez : 29-03-1992
+
+DTSTART:20200922T083000Z
+
+DTEND:20200922T090000Z
+
+SUMMARY:DSA a.s. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

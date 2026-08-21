@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Swisshelicopter//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250521T104534Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Swisshelicopter Candidate: Tom Massimo Wolff - 2003-11-22 - 2025 05 26 09:00 - VFR RT
+
+DTSTART:20250526T070000Z
+
+DTEND:20250526T073000Z
+
+SUMMARY:Swisshelicopter - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

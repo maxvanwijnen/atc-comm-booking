@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Daedalean//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240910T172800Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Daedalean Candidate: Luuk Adriaan Cornelis van Dijk  - 1969-09-16 - 2024 09 16 11:30 - VFR RT
+
+DTSTART:20240916T093000Z
+
+DTEND:20240916T100000Z
+
+SUMMARY:Daedalean - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

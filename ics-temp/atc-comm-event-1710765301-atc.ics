@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Josef Rademacher//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240318T133501Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Josef Rademacher Candidate: Josef Rademacher - 1968-06-23 - 2024 03 20 16:30 - VFR RT
+
+DTSTART:20240320T153000Z
+
+DTEND:20240320T160000Z
+
+SUMMARY:Josef Rademacher - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

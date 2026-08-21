@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Anthoni Van Wijnen//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260622T163617Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Anthoni Van Wijnen Candidate: Anthoni Van Wijnend - 1989-06-09 - 2026 06 25 15:00 - VFR RT
+
+DTSTART:20260625T130000Z
+
+DTEND:20260625T133000Z
+
+SUMMARY:Anthoni Van Wijnen - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//EAA Aviation Academy //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210811T201637Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: EAA Aviation Academy  \nLara Grassi  : 28-01-1999
+
+DTSTART:20210818T080000Z
+
+DTEND:20210818T083000Z
+
+SUMMARY:EAA Aviation Academy  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

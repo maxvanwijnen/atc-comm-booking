@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//AeroLocarno//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230217T183420Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: AeroLocarno Candidate: Marco Palazzo - 1986-08-17 - 2023 02 27 11:00 - VFR RT
+
+DTSTART:20230227T100000Z
+
+DTEND:20230227T103000Z
+
+SUMMARY:AeroLocarno - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alpha Aviation s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200728T144357Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alpha Aviation s.r.o. 
+
+ 
+ \n¨David Ivan : 06-06-2001
+
+DTSTART:20200731T063000Z
+
+DTEND:20200731T070000Z
+
+SUMMARY:Alpha Aviation s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

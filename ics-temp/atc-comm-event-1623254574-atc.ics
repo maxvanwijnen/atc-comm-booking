@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alsa Aero Locarno SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210609T160254Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alsa Aero Locarno SA \nUmberto Novacco : 12-05-2003\nRiccardo Bilotta : 12-12-2003\nStefano Bottini : 23-09-2003\nNicolas Gini : 21-10-2003
+
+DTSTART:20210617T083000Z
+
+DTEND:20210617T103000Z
+
+SUMMARY:Alsa Aero Locarno SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

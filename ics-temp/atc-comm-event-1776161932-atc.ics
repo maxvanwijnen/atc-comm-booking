@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Lion Helicopters s.r.o//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260414T121852Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Lion Helicopters s.r.o Candidate: Nikola Popnikolov - 1989-08-02 - 2026 04 17 09:30 - VFR RT
+
+DTSTART:20260417T073000Z
+
+DTEND:20260417T080000Z
+
+SUMMARY:Lion Helicopters s.r.o - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

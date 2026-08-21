@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aviatický klub s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200127T145032Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aviatický klub s.r.o. 
+
+ 
+ \nMervan Yigit : 15-11-1991
+
+DTSTART:20200204T143000Z
+
+DTEND:20200204T150000Z
+
+SUMMARY:Aviatický klub s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Marco Rossini//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250806T210944Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Marco Rossini Candidate: Marco Rossini - 1988-12-11 - 2025 08 16 10:00 - VFR RT
+
+DTSTART:20250816T080000Z
+
+DTEND:20250816T083000Z
+
+SUMMARY:Marco Rossini - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

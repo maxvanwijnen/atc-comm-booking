@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Eos Helicopter //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250624T100554Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Eos Helicopter  Candidate: Jenidi - 1995-02-20 - 2025 07 06 08:30 - VFR RT
+
+DTSTART:20250706T063000Z
+
+DTEND:20250706T070000Z
+
+SUMMARY:Eos Helicopter  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

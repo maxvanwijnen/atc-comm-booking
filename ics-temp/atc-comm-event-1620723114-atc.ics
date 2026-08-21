@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//DSA a.s.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210511T085154Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: DSA a.s. \nKonstantin Dudinskiy : 13-05-1988
+
+DTSTART:20210516T070000Z
+
+DTEND:20210516T073000Z
+
+SUMMARY:DSA a.s. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

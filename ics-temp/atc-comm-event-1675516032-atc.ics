@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Avilu sa flight school//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230204T140712Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Avilu sa flight school Candidate: Arianna Carcano - 1984-11-04 - 2023 02 20 10:00 - IFR RT
+
+DTSTART:20230220T090000Z
+
+DTEND:20230220T093000Z
+
+SUMMARY:Avilu sa flight school - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

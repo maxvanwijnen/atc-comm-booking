@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Czech Aviation FC s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20221019T142716Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Czech Aviation FC s.r.o. Candidate: Simona Krutska  - 1987-11-26 - 2022 10 27 16:30 - VFR RT
+
+DTSTART:20221027T143000Z
+
+DTEND:20221027T150000Z
+
+SUMMARY:Czech Aviation FC s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

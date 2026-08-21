@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//FlyForFun//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20260114T124801Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: FlyForFun Candidate: Sevil Bairamova  - 2002-01-01 - 2026 01 17 09:00 - VFR RT
+
+DTSTART:20260117T080000Z
+
+DTEND:20260117T083000Z
+
+SUMMARY:FlyForFun - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly For Fun//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250131T102221Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly For Fun Candidate: Radosław Dąbek - 1992-09-01 - 2025 02 10 11:00 - VFR RT
+
+DTSTART:20250210T100000Z
+
+DTEND:20250210T103000Z
+
+SUMMARY:Fly For Fun - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

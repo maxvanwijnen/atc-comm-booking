@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20191119T130510Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy s.r.o. 
+
+ 
+ \nIvan Vasylenko  : 08-07-1988
+
+DTSTART:20191122T153000Z
+
+DTEND:20191122T160000Z
+
+SUMMARY:Flying Academy s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

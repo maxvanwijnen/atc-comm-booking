@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Le Bijou //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211223T135158Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Le Bijou  \nAlexander Hübner : 22-03-1988
+
+DTSTART:20211224T120000Z
+
+DTEND:20211224T123000Z
+
+SUMMARY:Le Bijou  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

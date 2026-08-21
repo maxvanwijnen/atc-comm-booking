@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Austrian Aviation Training GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240528T201532Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Austrian Aviation Training GmbH Candidate: Ali Jalal Kousari - 1999-09-02 - 2024 06 19 09:30 - IFR RT
+
+DTSTART:20240619T073000Z
+
+DTEND:20240619T080000Z
+
+SUMMARY:Austrian Aviation Training GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

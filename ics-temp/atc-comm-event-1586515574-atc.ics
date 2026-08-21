@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Flying Academy s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20200410T104613Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Flying Academy s.r.o. 
+
+ 
+ \nVitaliy Filonov : 23-12-1997
+
+DTSTART:20200415T093000Z
+
+DTEND:20200415T100000Z
+
+SUMMARY:Flying Academy s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

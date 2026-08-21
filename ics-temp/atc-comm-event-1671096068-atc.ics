@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Private//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20221215T102108Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Private Candidate: Gabriela Adam - 1984-12-31 - 2022 12 22 15:00 - VFR RT
+
+DTSTART:20221222T140000Z
+
+DTEND:20221222T143000Z
+
+SUMMARY:Private - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

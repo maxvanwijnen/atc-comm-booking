@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//novi//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220622T153852Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: novi Candidate: andrea novi - 1965-12-04 - 2022 07 05 11:00 - VFR RT
+
+DTSTART:20220705T090000Z
+
+DTEND:20220705T093000Z
+
+SUMMARY:novi - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

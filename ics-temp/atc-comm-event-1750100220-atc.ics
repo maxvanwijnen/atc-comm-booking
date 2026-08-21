@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Blue Sky Aviation //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20250616T205700Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Blue Sky Aviation  Candidate: Ng Mun Yan  - 1989-07-06 - 2025 06 21 09:00 - VFR RT
+
+DTSTART:20250621T070000Z
+
+DTEND:20250621T073000Z
+
+SUMMARY:Blue Sky Aviation  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

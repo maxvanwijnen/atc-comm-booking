@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Yoav Pelled//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240524T083014Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Yoav Pelled Candidate: Yoav Pelled - 1967-07-15 - 2024 05 29 14:00 - VFR RT
+
+DTSTART:20240529T120000Z
+
+DTEND:20240529T123000Z
+
+SUMMARY:Yoav Pelled - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

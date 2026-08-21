@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Pedro Oliveira//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241112T130447Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Pedro Oliveira Candidate: Pedro_lbo@hotmail.com - 1993-02-06 - 2024 11 12 13:30 - VFR RT
+
+DTSTART:20241112T123000Z
+
+DTEND:20241112T130000Z
+
+SUMMARY:Pedro Oliveira - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Fly-West GmbH//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20221007T144240Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Fly-West GmbH Candidate: Jan Pardavy - 1994-06-09 - 2022 10 13 09:00 - VFR RT
+
+DTSTART:20221013T070000Z
+
+DTEND:20221013T073000Z
+
+SUMMARY:Fly-West GmbH - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

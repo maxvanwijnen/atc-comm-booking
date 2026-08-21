@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//EOS Helicopter academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251126T202834Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: EOS Helicopter academy Candidate: Martino Ferrari - 2004-07-12 - 2025 12 03 08:30 - VFR RT
+
+DTSTART:20251203T073000Z
+
+DTEND:20251203T080000Z
+
+SUMMARY:EOS Helicopter academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

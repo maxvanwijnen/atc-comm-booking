@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Jonathan Treston//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20220504T090930Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Jonathan Treston Candidate: Jonathan Treston - 1996-08-27 - 2022 05 20 09:30 - IFR RT
+
+DTSTART:20220520T073000Z
+
+DTEND:20220520T080000Z
+
+SUMMARY:Jonathan Treston - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

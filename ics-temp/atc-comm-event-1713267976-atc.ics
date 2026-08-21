@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Directfly//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240416T134616Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Directfly Candidate: Jose Garcia Esteban - 1980-06-14 - 2024 04 29 09:00 - VFR RT
+
+DTSTART:20240429T070000Z
+
+DTEND:20240429T073000Z
+
+SUMMARY:Directfly - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

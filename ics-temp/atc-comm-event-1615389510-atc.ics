@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aviatický klub s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210310T151830Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aviatický klub s.r.o. \nAnatolii Ploskov : 18-03-1987
+
+DTSTART:20210319T143000Z
+
+DTEND:20210319T150000Z
+
+SUMMARY:Aviatický klub s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

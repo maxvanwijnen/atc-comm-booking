@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Skyguide//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20241111T081416Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Skyguide Candidate: Jacopo Casini - 1995-09-05 - 2024 11 13 15:30 - VFR RT
+
+DTSTART:20241113T143000Z
+
+DTEND:20241113T150000Z
+
+SUMMARY:Skyguide - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

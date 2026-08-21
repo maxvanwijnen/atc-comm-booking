@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//EPST BV//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210216T141729Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: EPST BV \nBas Cornelis Willem Wolters : 08-10-1997\nBas Cornelis Willem Wolters : 08-10-1997
+
+DTSTART:20210301T090000Z
+
+DTEND:20210301T100000Z
+
+SUMMARY:EPST BV - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

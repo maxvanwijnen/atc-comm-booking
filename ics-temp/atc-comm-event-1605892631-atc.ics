@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Alsa Aero Locarno SA//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20201120T171711Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Alsa Aero Locarno SA \nSebastiao Perestrello de Vasconcellos de Lancastre : 24-07-1995\nSebastiao Perestrello de Vasconcellos de Lancastre : 24-07-1995\nGonçalo Alexandre Oliveira Rosa : 24-06-2000\nGonçalo Alexandre Oliveira Rosa : 24-06-2000\nRodolfo Correia Rodrigues : 02-01-1991\nRodolfo Correia Rodrigues : 02-01-1991
+
+DTSTART:20201202T070000Z
+
+DTEND:20201202T100000Z
+
+SUMMARY:Alsa Aero Locarno SA - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

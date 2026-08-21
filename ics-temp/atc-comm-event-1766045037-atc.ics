@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Lion Helicopters s.r.o//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20251218T090357Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Lion Helicopters s.r.o Candidate: Sarah Minich - 1999-12-12 - 2025 12 24 11:00 - VFR RT
+
+DTSTART:20251224T100000Z
+
+DTEND:20251224T103000Z
+
+SUMMARY:Lion Helicopters s.r.o - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

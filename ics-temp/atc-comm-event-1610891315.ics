@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//ATC-COMM//Exam booking//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210117T134835Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DTSTART:20210121T073000Z
+
+DTEND:20210121T103000Z
+
+SUMMARY:ATC-COMM Exams
+
+DESCRIPTION:Kandidaten\nRiccardo Peccati : 1999-05-31\nRiccardo Peccati : 1999-05-31\nAndrea Brusco : 1999-07-22\nAndrea Brusco : 1999-07-22\nOrazio Melone : 1996-08-31\nOrazio Melone : 1996-08-31
+
+END:VEVENT
+
+END:VCALENDAR

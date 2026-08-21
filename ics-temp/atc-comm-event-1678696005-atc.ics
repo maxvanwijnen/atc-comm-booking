@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Swiss Helicopter//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20230313T092645Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Swiss Helicopter Candidate: Felice von Wyl - 2001-02-06 - 2023 03 15 09:00 - VFR RT
+
+DTSTART:20230315T080000Z
+
+DTEND:20230315T083000Z
+
+SUMMARY:Swiss Helicopter - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

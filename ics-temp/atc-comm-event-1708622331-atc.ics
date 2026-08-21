@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Eos Helicopter Academy//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20240222T181851Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Eos Helicopter Academy Candidate: Simone Pizzuti - 1996-10-26 - 2024 03 29 10:30 - VFR RT
+
+DTSTART:20240329T093000Z
+
+DTEND:20240329T100000Z
+
+SUMMARY:Eos Helicopter Academy - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

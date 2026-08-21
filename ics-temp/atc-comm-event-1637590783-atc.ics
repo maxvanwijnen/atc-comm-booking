@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Lion Helicopters s.r.o.//Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20211122T151943Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Lion Helicopters s.r.o. \nMichal Voženílek : 10-03-1992
+
+DTSTART:20211125T150000Z
+
+DTEND:20211125T153000Z
+
+SUMMARY:Lion Helicopters s.r.o. - remote examen
+
+END:VEVENT
+
+END:VCALENDAR

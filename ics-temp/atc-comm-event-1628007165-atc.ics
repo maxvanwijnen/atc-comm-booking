@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+
+VERSION:2.0
+
+PRODID:-//Aviation Academy Austria //Remote examen//EN
+
+BEGIN:VEVENT
+
+DTSTAMP:20210803T161245Z
+
+ORGANIZER;CN=Richard Meinders:MAILTO:info@atc-comm.com
+
+DESCRIPTION:Vliegschool: Aviation Academy Austria  \nAimen Areibi : 20-01-1986
+
+DTSTART:20210805T083000Z
+
+DTEND:20210805T090000Z
+
+SUMMARY:Aviation Academy Austria  - remote examen
+
+END:VEVENT
+
+END:VCALENDAR
